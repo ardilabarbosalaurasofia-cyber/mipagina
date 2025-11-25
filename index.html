@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tienda de Ropa - Frulups</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Aquí irá el CSS externo cuando lo pidas -->
+  <!-- En producción podrías incluir <link rel="stylesheet" href="styles.css"> -->
+</head>
+<body>
+  <!-- Header / navegación -->
+  <header id="site-header">
+    <div class="container">
+      <div class="brand">
+        <a href="#">Frulups</a>
+      </div>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="#coleccion">Colección</a></li>
+          <li><a href="#sobre-nosotros">Sobre</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero simple -->
+  <section id="hero">
+    <div class="container">
+      <h1>Bienvenid@ a FruLups</h1>
+      <p>Ropa cómoda, moderna y consciente. Descubre la nueva colección.</p>
+      <p><a href="#coleccion" class="cta">Ver colección</a></p>
+    </div>
+  </section>
+
+  <!-- Sección de productos -->
+  <main>
+    <section id="coleccion" class="container">
+      <h2>Nuestra colección</h2>
+      <p class="intro">Selecciona una prenda para ver más detalles.</p>
+
+      <!-- Grid de productos -->
+      <ul class="product-grid" aria-live="polite">
+        <!-- Producto 1 -->
+        <li class="product-card" data-id="p1">
+          <img src="./vestido.png" alt="Vestido estampado - vista frontal">
+          <h3 class="product-title">Vestido estampado</h3>
+          <p class="price">$79.900</p>
+          <p class="product-desc">Vestido ligero, perfecto para el día a día.</p>
+          <div class="actions">
+            <button type="button" class="btn-add" data-product-id="p1">Agregar</button>
+            <button type="button" class="btn-details" data-product-id="p1">Ver</button>
+          </div>
+        </li>
+
+        <!-- Producto 2 -->
+        <li class="product-card" data-id="p2">
+          <img src="./camisa.jpg" alt="Blusa casual - vista frontal">
+          <h3 class="product-title">Blusa casual</h3>
+          <p class="price">$39.900</p>
+          <p class="product-desc">Blusa de algodón, escote redondo.</p>
+          <div class="actions">
+            <button type="button" class="btn-add" data-product-id="p2">Agregar</button>
+            <button type="button" class="btn-details" data-product-id="p2">Ver</button>
+          </div>
+        </li>
+
+        <!-- Producto 3 -->
+        <li class="product-card" data-id="p3">
+          <img src="./chaqueta.png" alt="Chaqueta ligera - vista frontal">
+          <h3 class="product-title">Chaqueta ligera</h3>
+          <p class="price">$129.900</p>
+          <p class="product-desc">Chaqueta con cierre y capucha desmontable.</p>
+          <div class="actions">
+            <button type="button" class="btn-add" data-product-id="p3">Agregar</button>
+            <button type="button" class="btn-details" data-product-id="p3">Ver</button>
+          </div>
+        </li>
+
+        <!-- Producto 4 (ejemplo) -->
+        <li class="product-card" data-id="p4">
+          <img src="./pantalon.png" alt="Jean - vista frontal">
+          <h3 class="product-title">Jean skinny</h3>
+          <p class="price">$99.900</p>
+          <p class="product-desc">Jean elástico, corte entallado.</p>
+          <div class="actions">
+            <button type="button" class="btn-add" data-product-id="p4">Agregar</button>
+            <button type="button" class="btn-details" data-product-id="p4">Ver</button>
+          </div>
+        </li>
+      </ul>
+
+      <!-- Lugar para más productos: duplica <li class="product-card"> para añadir más -->
+    </section>
+
+    <!-- Sección sobre nosotros -->
+    <section id="sobre-nosotros" class="container">
+      <h2>Sobre nosotros</h2>
+      <p>Frulups nace de la pasión por prendas bien hechas y responsables. Producción local y materiales pensados para durar.</p>
+    </section>
+
+    <!-- Sección de comentarios (simple formulario estático) -->
+    <section id="comentarios" class="container">
+      <h2>Comentarios de clientes</h2>
+      <p>Puedes dejar un comentario.</p>
+      <form id="comentario-form" action="#" method="post">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre">
+
+        <label for="texto">Comentario</label>
+        <textarea id="texto" name="texto" rows="4" placeholder="Escribe tu opinión..."></textarea>
+
+        <label for="valoracion">Valoración</label>
+        <select id="valoracion" name="valoracion">
+          <option value="5">5 - Excelente</option>
+          <option value="4">4 - Muy bien</option>
+          <option value="3">3 - Bien</option>
+          <option value="2">2 - Regular</option>
+          <option value="1">1 - Malo</option>
+        </select>
+
+        <div class="form-actions">
+          <button type="submit">Enviar comentario</button>
+        </div>
+      </form>
+
+      <!-- Lista de comentarios (estática, ejemplo) -->
+      <ul id="lista-comentarios" class="comentarios-list">
+        <li>
+          <strong>Ana</strong> <span class="rating">★★★★★</span>
+          <p>Me encantó la calidad del vestido, volveré a comprar.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contacto sencillo -->
+    <section id="contacto" class="container">
+      <h2>Contacto</h2>
+      <p>¿Preguntas? Escríbenos a <a href="mailto:hola@frulups.co">hola@frulups.co</a> o síguenos en redes.</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="site-footer">
+    <div class="container">
+      <p>&copy; <span id="anio"></span> FruLups — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Pequeños marcadores para futuras funcionalidades JS -->
+  <!--
+    - Añadir styles.css y scripts.js en archivos separados.
+    - Los botones .btn-add y .btn-details tienen data-product-id para enlazarlos con JS.
+    - El footer usa #anio; en JS podemos insertar el año actual.
+  -->
+
+  <script>
+    // =============================
+// INSERCIÓN DEL AÑO EN EL FOOTER
+// =============================
+const yearSpan = document.getElementById("anio");
+if (yearSpan) {
+  yearSpan.textContent = new Date().getFullYear();
+}
+
+// =============================
+// FUNCIÓN: AGREGAR PRODUCTO (SIMULADO)
+// =============================
+const botonesAgregar = document.querySelectorAll(".btn-add");
+botonesAgregar.forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.productId;
+    alert(`Producto agregado al carrito: ${id}`);
+  });
+});
+
+// =============================
+// FUNCIÓN: VER DETALLES DE PRODUCTO (SIMULADO)
+// =============================
+const botonesDetalles = document.querySelectorAll(".btn-details");
+botonesDetalles.forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.productId;
+    alert(`Detalles del producto: ${id}`);
+  });
+});
+
+// =============================
+// FORMULARIO DE COMENTARIOS (SIMULADO)
+// =============================
+const form = document.getElementById("comentario-form");
+const listaComentarios = document.getElementById("lista-comentarios");
+
+if (form) {
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const nombre = document.getElementById("nombre").value.trim();
+    const texto = document.getElementById("texto").value.trim();
+    const valoracion = document.getElementById("valoracion").value;
+
+    if (nombre === "" || texto === "") {
+      alert("Por favor llena todos los campos.");
+      return;
+    }
+
+    // Crear elemento nuevo
+    const li = document.createElement("li");
+    li.innerHTML = `
+      <strong>${nombre}</strong> <span class="rating">${"★".repeat(valoracion)}</span>
+      <p>${texto}</p>
+    `;
+
+    // Agregar a la lista
+    listaComentarios.appendChild(li);
+
+    // Limpiar formulario
+    form.reset();
+
+    alert("Comentario enviado");
+  });
+}   
+  </script>
+
+</body>
+</html>
